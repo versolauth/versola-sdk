@@ -22,7 +22,7 @@
 
 services:
   postgres:
-    image: postgres:18
+    image: postgres:19
     environment:
       POSTGRES_USER: dev
       POSTGRES_PASSWORD: "1234"
